@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Environment
+.env
+
+# Local user data & backups
+data/
+
+# Large downloadable offline voice model (~68 MB; see README.md)
+aries/assets/vosk-model-small-en-us-0.15/
